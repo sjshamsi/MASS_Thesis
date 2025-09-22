@@ -1,0 +1,47 @@
+********************
+LOG - 2025-09-08 05:10:39
+********************
+
+Final parameters:
+
+            save_dir: /content/drive/MyDrive/Thesis/LinBins_50x50/Various_ByName_Imbalanced_weightedCCE_ValidLoss_3QSOClasses/vit_base_mci_224/
+            model: vit_base_mci_224
+            pretrained: (True,)
+            batch_size: 128
+            loss_function: FlattenedLoss of CrossEntropyLoss()
+            loss_function_weights = tensor([ 1.1894, 18.2671,  9.5700])
+            learning_rate: 0.0006918309954926372
+            epochs: 20
+            freeze_epochs: 1
+            CallBack_monitor: valid_loss
+            CallBack_comp: None
+            pass_if_nonempty_dir: False
+            auto_overwrite: True   
+        Cross-Validation Fold Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.87      0.45      0.59      2493
+          QR       0.08      0.34      0.13       180
+          QX       0.16      0.52      0.24       295
+
+    accuracy                           0.45      2968
+   macro avg       0.37      0.44      0.32      2968
+weighted avg       0.75      0.45      0.53      2968
+
+
+Test-Set Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.89      0.46      0.61      2941
+          QR       0.08      0.38      0.13       177
+          QX       0.17      0.48      0.25       375
+
+    accuracy                           0.46      3493
+   macro avg       0.38      0.44      0.33      3493
+weighted avg       0.77      0.46      0.54      3493
+
+
+
+
+
+

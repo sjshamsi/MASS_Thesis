@@ -1,0 +1,47 @@
+********************
+LOG - 2025-09-08 03:57:44
+********************
+
+Final parameters:
+
+            save_dir: /content/drive/MyDrive/Thesis/LinBins_50x50/Various_ByName_Imbalanced_weightedCCE_ValidLoss_3QSOClasses/resnet18/
+            model: resnet18
+            pretrained: (True,)
+            batch_size: 128
+            loss_function: FlattenedLoss of CrossEntropyLoss()
+            loss_function_weights = tensor([ 1.1894, 18.2671,  9.5700])
+            learning_rate: 0.0003981071640737355
+            epochs: 20
+            freeze_epochs: 1
+            CallBack_monitor: valid_loss
+            CallBack_comp: None
+            pass_if_nonempty_dir: False
+            auto_overwrite: True   
+        Cross-Validation Fold Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.89      0.54      0.67      2493
+          QR       0.09      0.41      0.15       180
+          QX       0.21      0.45      0.28       295
+
+    accuracy                           0.52      2968
+   macro avg       0.40      0.47      0.37      2968
+weighted avg       0.77      0.52      0.60      2968
+
+
+Test-Set Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.88      0.55      0.68      2941
+          QR       0.07      0.35      0.11       177
+          QX       0.18      0.35      0.24       375
+
+    accuracy                           0.52      3493
+   macro avg       0.38      0.42      0.34      3493
+weighted avg       0.77      0.52      0.60      3493
+
+
+
+
+
+

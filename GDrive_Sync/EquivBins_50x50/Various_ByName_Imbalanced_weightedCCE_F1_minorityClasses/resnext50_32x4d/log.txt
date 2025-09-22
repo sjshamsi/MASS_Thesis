@@ -1,0 +1,64 @@
+********************
+LOG - 2025-09-08 00:30:25
+********************
+
+Final parameters:
+
+            save_dir: /content/drive/MyDrive/Thesis/EquivBins_50x50/Various_ByName_Imbalanced_weightedCCE_F1_minorityClasses/resnext50_32x4d/
+            model: resnext50_32x4d
+            pretrained: (True,)
+            batch_size: 32
+            loss_function: FlattenedLoss of CrossEntropyLoss()
+            loss_function_weights = tensor([ 3.3318, 45.0319, 51.0000,  8.1170, 18.8552, 49.8000,  9.2727, 38.8349,
+         9.9133,  4.8936, 43.6392])
+            learning_rate: 0.0012022644514217973
+            epochs: 20
+            freeze_epochs: 1
+            CallBack_monitor: f1_score
+            CallBack_comp: None
+            pass_if_nonempty_dir: False
+            auto_overwrite: True   
+        Cross-Validation Fold Classification Report:
+              precision    recall  f1-score   support
+
+           A       0.62      0.30      0.40       423
+          AR       0.03      0.11      0.05        27
+         ARX       0.08      0.23      0.11        31
+          AX       0.28      0.22      0.25       171
+      BL Lac       0.24      0.40      0.30        88
+         BRX       0.05      0.16      0.07        37
+          QR       0.29      0.29      0.29       174
+         QRX       0.07      0.22      0.10        32
+   QSO RLFRS       0.20      0.12      0.15       153
+          QX       0.44      0.25      0.32       329
+   Seyfert_1       0.06      0.29      0.09        28
+
+    accuracy                           0.25      1493
+   macro avg       0.21      0.23      0.19      1493
+weighted avg       0.38      0.25      0.29      1493
+
+
+Test-Set Classification Report:
+              precision    recall  f1-score   support
+
+           A       0.56      0.27      0.36       521
+          AR       0.03      0.15      0.06        34
+         ARX       0.06      0.16      0.09        37
+          AX       0.27      0.20      0.23       219
+      BL Lac       0.22      0.44      0.30        78
+         BRX       0.07      0.27      0.11        44
+          QR       0.26      0.25      0.26       191
+         QRX       0.10      0.22      0.14        59
+   QSO RLFRS       0.22      0.10      0.14       172
+          QX       0.41      0.23      0.30       369
+   Seyfert_1       0.06      0.29      0.10        34
+
+    accuracy                           0.24      1758
+   macro avg       0.21      0.24      0.19      1758
+weighted avg       0.35      0.24      0.27      1758
+
+
+
+
+
+

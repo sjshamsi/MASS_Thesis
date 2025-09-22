@@ -1,0 +1,452 @@
+
+************************************************************
+LOG - 2025-08-29 07:28:16
+************************************************************
+
+Input Parameters:
+save_directory:			/content/drive/MyDrive/Thesis/Moreno-Cartagena_experiments/Equivalent_Bins_128x128/ByName_ImbalancedTraining_F1Metric_WeightedCrossEntropLoss_smallClasses_largeLR/
+image_df_Xcol:			2x2_LC_DMDT_PIL
+image_df_ycol:			type
+pass_if_nonempty_dir:			False
+overwrite_save_directory:			False
+train_valid_test_ratios:			(0.75, 0.15, 0.15)
+image_resize_pixels:			256
+batch_size:			32
+dataloaders:			None
+CrossEntropyLossFlat_weights:			None
+loss_function:			WeightedCrossEntropyLossFlat
+cnn_model:			swinv2_tiny_window16_256
+learner:			None
+learning_rate:			-15
+epochs:			20
+freeze_epochs:			1
+CallBack_monitor:			f1_score
+CallBack_comp:			<ufunc 'greater'>
+
+Catagory distribution:
+type
+A                           3118
+QX                          2424
+AX                          1308
+QR                          1274
+QSO RLoud flat radio sp.    1075
+BL Lac                       574
+QRX                          306
+BRX                          232
+B                              0
+BR                             0
+QR2                            0
+Q                              0
+AR                             0
+ARX                            0
+Seyfert_1                      0
+Q2X                            0
+Q2                             0
+AR2                            0
+Blazar Uncertain type          0
+BX                             0
+N                              0
+A2X                            0
+A2                             0
+BL Lac-galaxy dominated        0
+K                              0
+KR                             0
+NX                             0
+NR                             0
+KX                             0
+Name: count, dtype: int64
+
+Learner Summary:
+Sequential (Input shape: 32 x 3 x 256 x 256)
+============================================================================
+Layer (type)         Output Shape         Param #    Trainable 
+============================================================================
+                     32 x 96 x 64 x 64   
+Conv2d                                    4704       False     
+LayerNorm                                 192        True      
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 31 x 31 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 31 x 31 x 3    
+Linear                                    1536       False     
+Dropout                                                        
+Linear                                    9312       False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 192        True      
+Identity                                                       
+____________________________________________________________________________
+                     32 x 4096 x 384     
+Linear                                    37248      False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 4096 x 96      
+Linear                                    36960      False     
+Dropout                                                        
+LayerNorm                                 192        True      
+Identity                                                       
+____________________________________________________________________________
+                     32 x 31 x 31 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 31 x 31 x 3    
+Linear                                    1536       False     
+Dropout                                                        
+Linear                                    9312       False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 192        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 4096 x 384     
+Linear                                    37248      False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 4096 x 96      
+Linear                                    36960      False     
+Dropout                                                        
+LayerNorm                                 192        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 1024 x 192     
+Linear                                    73728      False     
+LayerNorm                                 384        True      
+____________________________________________________________________________
+                     32 x 31 x 31 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 31 x 31 x 6    
+Linear                                    3072       False     
+Dropout                                                        
+Linear                                    37056      False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 384        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 1024 x 768     
+Linear                                    148224     False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 1024 x 192     
+Linear                                    147648     False     
+Dropout                                                        
+LayerNorm                                 384        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 31 x 31 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 31 x 31 x 6    
+Linear                                    3072       False     
+Dropout                                                        
+Linear                                    37056      False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 384        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 1024 x 768     
+Linear                                    148224     False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 1024 x 192     
+Linear                                    147648     False     
+Dropout                                                        
+LayerNorm                                 384        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 256 x 384      
+Linear                                    294912     False     
+LayerNorm                                 768        True      
+____________________________________________________________________________
+                     32 x 31 x 31 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 31 x 31 x 12   
+Linear                                    6144       False     
+Dropout                                                        
+Linear                                    147840     False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 256 x 1536     
+Linear                                    591360     False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 256 x 384      
+Linear                                    590208     False     
+Dropout                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 31 x 31 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 31 x 31 x 12   
+Linear                                    6144       False     
+Dropout                                                        
+Linear                                    147840     False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 256 x 1536     
+Linear                                    591360     False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 256 x 384      
+Linear                                    590208     False     
+Dropout                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 31 x 31 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 31 x 31 x 12   
+Linear                                    6144       False     
+Dropout                                                        
+Linear                                    147840     False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 256 x 1536     
+Linear                                    591360     False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 256 x 384      
+Linear                                    590208     False     
+Dropout                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 31 x 31 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 31 x 31 x 12   
+Linear                                    6144       False     
+Dropout                                                        
+Linear                                    147840     False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 256 x 1536     
+Linear                                    591360     False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 256 x 384      
+Linear                                    590208     False     
+Dropout                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 31 x 31 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 31 x 31 x 12   
+Linear                                    6144       False     
+Dropout                                                        
+Linear                                    147840     False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 256 x 1536     
+Linear                                    591360     False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 256 x 384      
+Linear                                    590208     False     
+Dropout                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 31 x 31 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 31 x 31 x 12   
+Linear                                    6144       False     
+Dropout                                                        
+Linear                                    147840     False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 256 x 1536     
+Linear                                    591360     False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 256 x 384      
+Linear                                    590208     False     
+Dropout                                                        
+LayerNorm                                 768        True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 64 x 768       
+Linear                                    1179648    False     
+LayerNorm                                 1536       True      
+____________________________________________________________________________
+                     32 x 15 x 15 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 15 x 15 x 24   
+Linear                                    12288      False     
+Dropout                                                        
+Linear                                    590592     False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 1536       True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 64 x 3072      
+Linear                                    2362368    False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 64 x 768       
+Linear                                    2360064    False     
+Dropout                                                        
+LayerNorm                                 1536       True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 15 x 15 x 512  
+Linear                                    1536       False     
+ReLU                                                           
+____________________________________________________________________________
+                     32 x 15 x 15 x 24   
+Linear                                    12288      False     
+Dropout                                                        
+Linear                                    590592     False     
+Dropout                                                        
+Softmax                                                        
+LayerNorm                                 1536       True      
+DropPath                                                       
+____________________________________________________________________________
+                     32 x 64 x 3072      
+Linear                                    2362368    False     
+GELU                                                           
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 64 x 768       
+Linear                                    2360064    False     
+Dropout                                                        
+LayerNorm                                 1536       True      
+DropPath                                                       
+Identity                                                       
+LayerNorm                                 1536       True      
+Identity                                                       
+BatchNorm1d                               1536       True      
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 512            
+Linear                                    393216     True      
+ReLU                                                           
+BatchNorm1d                               1024       True      
+Dropout                                                        
+____________________________________________________________________________
+                     32 x 8              
+Linear                                    4096       True      
+____________________________________________________________________________
+
+Total params: 21,499,424
+Total trainable params: 421,952
+Total non-trainable params: 21,077,472
+
+Optimizer used: <function Adam at 0x7f12bb71f9c0>
+Loss function: FlattenedLoss of CrossEntropyLoss()
+
+Model frozen up to parameter group #1
+
+Callbacks:
+  - TrainEvalCallback
+  - CastToTensor
+  - Recorder
+  - ProgressCallback
+
+Final Parameters:
+save_directory:			/content/drive/MyDrive/Thesis/Moreno-Cartagena_experiments/Equivalent_Bins_128x128/ByName_ImbalancedTraining_F1Metric_WeightedCrossEntropLoss_smallClasses_largeLR/
+image_df_Xcol:			2x2_LC_DMDT_PIL
+image_df_ycol:			type
+pass_if_nonempty_dir:			False
+overwrite_save_directory:			False
+train_valid_test_ratios:			(0.75, 0.15, 0.15)
+image_resize_pixels:			256
+batch_size:			32
+dataloaders:			<fastai.data.core.DataLoaders object at 0x7f127e4bd220>
+CrossEntropyLossFlat_weights:			tensor([ 3.2836,  8.0183, 17.4235, 42.9608,  8.1223, 32.5799,  9.8031,  4.2689])
+loss_function:			FlattenedLoss of CrossEntropyLoss()
+cnn_model:			swinv2_tiny_window16_256
+learner:			<fastai.learner.Learner object at 0x7f10fc1c3890>
+learning_rate:			-15
+epochs:			20
+freeze_epochs:			1
+CallBack_monitor:			f1_score
+CallBack_comp:			<ufunc 'greater'>
+
+Cross-Validation Fold Classification Report:
+                          precision    recall  f1-score   support
+
+                       A       0.31      1.00      0.48       412
+                      AX       0.00      0.00      0.00       170
+                  BL Lac       0.00      0.00      0.00        82
+                     BRX       0.00      0.00      0.00        33
+                      QR       0.00      0.00      0.00       150
+                     QRX       0.00      0.00      0.00        31
+QSO RLoud flat radio sp.       0.00      0.00      0.00       122
+                      QX       0.00      0.00      0.00       314
+
+                accuracy                           0.31      1314
+               macro avg       0.04      0.12      0.06      1314
+            weighted avg       0.10      0.31      0.15      1314
+
+
+Test-Set Classification Report:
+                          precision    recall  f1-score   support
+
+                       A       0.29      1.00      0.45       449
+                      AX       0.00      0.00      0.00       215
+                  BL Lac       0.00      0.00      0.00        71
+                     BRX       0.00      0.00      0.00        28
+                      QR       0.00      0.00      0.00       195
+                     QRX       0.00      0.00      0.00        37
+QSO RLoud flat radio sp.       0.00      0.00      0.00       181
+                      QX       0.00      0.00      0.00       371
+
+                accuracy                           0.29      1547
+               macro avg       0.04      0.12      0.06      1547
+            weighted avg       0.08      0.29      0.13      1547
+
+

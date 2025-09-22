@@ -1,0 +1,11 @@
+Original_Data/
+GoogleDrive/
+*.parquet
+*.pkl
+*.csv
+*.pth
+*.pyc
+*.npy
+*.h5
+*.docx
+*.p

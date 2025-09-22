@@ -1,0 +1,47 @@
+********************
+LOG - 2025-09-08 03:07:34
+********************
+
+Final parameters:
+
+            save_dir: /content/drive/MyDrive/Thesis/EquivBins_50x50/Various_ByName_Balanced_weightedCCE_ValidLoss_3QSOClasses/convnext_base/
+            model: convnext_base
+            pretrained: (True,)
+            batch_size: 128
+            loss_function: FlattenedLoss of CrossEntropyLoss()
+            loss_function_weights = tensor([2.9558, 3.0174, 3.0279])
+            learning_rate: 0.0010000000474974513
+            epochs: 20
+            freeze_epochs: 1
+            CallBack_monitor: valid_loss
+            CallBack_comp: <ufunc 'less'>
+            pass_if_nonempty_dir: False
+            auto_overwrite: True   
+        Cross-Validation Fold Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.36      0.45      0.40       140
+          QR       0.42      0.34      0.37       158
+          QX       0.53      0.52      0.52       161
+
+    accuracy                           0.43       459
+   macro avg       0.44      0.43      0.43       459
+weighted avg       0.44      0.43      0.43       459
+
+
+Test-Set Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.94      0.48      0.64     18557
+          QR       0.02      0.32      0.03       256
+          QX       0.12      0.46      0.19      1406
+
+    accuracy                           0.48     20219
+   macro avg       0.36      0.42      0.28     20219
+weighted avg       0.87      0.48      0.60     20219
+
+
+
+
+
+

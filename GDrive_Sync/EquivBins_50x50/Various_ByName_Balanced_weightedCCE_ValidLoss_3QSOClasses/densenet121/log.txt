@@ -1,0 +1,47 @@
+********************
+LOG - 2025-09-08 03:05:42
+********************
+
+Final parameters:
+
+            save_dir: /content/drive/MyDrive/Thesis/EquivBins_50x50/Various_ByName_Balanced_weightedCCE_ValidLoss_3QSOClasses/densenet121/
+            model: densenet121
+            pretrained: (True,)
+            batch_size: 128
+            loss_function: FlattenedLoss of CrossEntropyLoss()
+            loss_function_weights = tensor([2.9558, 3.0174, 3.0279])
+            learning_rate: 0.0008317637839354575
+            epochs: 20
+            freeze_epochs: 1
+            CallBack_monitor: valid_loss
+            CallBack_comp: <ufunc 'less'>
+            pass_if_nonempty_dir: False
+            auto_overwrite: True   
+        Cross-Validation Fold Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.34      0.38      0.36       140
+          QR       0.43      0.37      0.40       158
+          QX       0.46      0.47      0.46       161
+
+    accuracy                           0.41       459
+   macro avg       0.41      0.41      0.41       459
+weighted avg       0.41      0.41      0.41       459
+
+
+Test-Set Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.94      0.40      0.56     18557
+          QR       0.01      0.34      0.03       256
+          QX       0.10      0.44      0.17      1406
+
+    accuracy                           0.40     20219
+   macro avg       0.35      0.39      0.25     20219
+weighted avg       0.87      0.40      0.53     20219
+
+
+
+
+
+

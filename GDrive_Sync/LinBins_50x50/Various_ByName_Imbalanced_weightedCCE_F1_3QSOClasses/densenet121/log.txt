@@ -1,0 +1,47 @@
+********************
+LOG - 2025-09-08 05:38:24
+********************
+
+Final parameters:
+
+            save_dir: /content/drive/MyDrive/Thesis/LinBins_50x50/Various_ByName_Imbalanced_weightedCCE_F1_3QSOClasses/densenet121/
+            model: densenet121
+            pretrained: (True,)
+            batch_size: 128
+            loss_function: FlattenedLoss of CrossEntropyLoss()
+            loss_function_weights = tensor([ 1.1896, 18.2275,  9.5700])
+            learning_rate: 0.0003981071640737355
+            epochs: 20
+            freeze_epochs: 1
+            CallBack_monitor: f1_score
+            CallBack_comp: None
+            pass_if_nonempty_dir: False
+            auto_overwrite: True   
+        Cross-Validation Fold Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.86      0.61      0.71      2498
+          QR       0.07      0.23      0.10       153
+          QX       0.17      0.36      0.23       317
+
+    accuracy                           0.56      2968
+   macro avg       0.37      0.40      0.35      2968
+weighted avg       0.75      0.56      0.63      2968
+
+
+Test-Set Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.86      0.62      0.72      2938
+          QR       0.06      0.18      0.09       202
+          QX       0.17      0.38      0.24       353
+
+    accuracy                           0.57      3493
+   macro avg       0.36      0.39      0.35      3493
+weighted avg       0.74      0.57      0.63      3493
+
+
+
+
+
+

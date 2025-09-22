@@ -1,0 +1,47 @@
+********************
+LOG - 2025-09-08 03:24:46
+********************
+
+Final parameters:
+
+            save_dir: /content/drive/MyDrive/Thesis/EquivBins_50x50/Various_ByName_Balanced_weightedCCE_F1_3QSOClasses/efficientvit_b0/
+            model: efficientvit_b0
+            pretrained: (True,)
+            batch_size: 128
+            loss_function: FlattenedLoss of CrossEntropyLoss()
+            loss_function_weights = tensor([2.9558, 3.0174, 3.0279])
+            learning_rate: 0.0014454397605732083
+            epochs: 20
+            freeze_epochs: 1
+            CallBack_monitor: f1_score
+            CallBack_comp: None
+            pass_if_nonempty_dir: False
+            auto_overwrite: True   
+        Cross-Validation Fold Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.36      0.39      0.37       140
+          QR       0.38      0.30      0.34       158
+          QX       0.44      0.49      0.46       161
+
+    accuracy                           0.39       459
+   macro avg       0.39      0.39      0.39       459
+weighted avg       0.39      0.39      0.39       459
+
+
+Test-Set Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.94      0.46      0.61     18557
+          QR       0.02      0.38      0.03       256
+          QX       0.11      0.47      0.18      1406
+
+    accuracy                           0.46     20219
+   macro avg       0.36      0.44      0.28     20219
+weighted avg       0.87      0.46      0.58     20219
+
+
+
+
+
+

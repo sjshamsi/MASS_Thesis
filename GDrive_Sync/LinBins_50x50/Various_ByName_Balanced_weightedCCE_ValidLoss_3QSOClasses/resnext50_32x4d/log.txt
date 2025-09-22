@@ -1,0 +1,47 @@
+********************
+LOG - 2025-09-08 05:43:16
+********************
+
+Final parameters:
+
+            save_dir: /content/drive/MyDrive/Thesis/LinBins_50x50/Various_ByName_Balanced_weightedCCE_ValidLoss_3QSOClasses/resnext50_32x4d/
+            model: resnext50_32x4d
+            pretrained: (True,)
+            batch_size: 128
+            loss_function: FlattenedLoss of CrossEntropyLoss()
+            loss_function_weights = tensor([2.9558, 3.0174, 3.0279])
+            learning_rate: 0.0012022644514217973
+            epochs: 20
+            freeze_epochs: 1
+            CallBack_monitor: valid_loss
+            CallBack_comp: <ufunc 'less'>
+            pass_if_nonempty_dir: False
+            auto_overwrite: True   
+        Cross-Validation Fold Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.38      0.26      0.31       140
+          QR       0.36      0.54      0.43       158
+          QX       0.45      0.34      0.39       161
+
+    accuracy                           0.39       459
+   macro avg       0.39      0.38      0.38       459
+weighted avg       0.39      0.39      0.38       459
+
+
+Test-Set Classification Report:
+              precision    recall  f1-score   support
+
+           Q       0.94      0.23      0.37     18557
+          QR       0.01      0.57      0.03       256
+          QX       0.09      0.29      0.14      1406
+
+    accuracy                           0.24     20219
+   macro avg       0.35      0.36      0.18     20219
+weighted avg       0.87      0.24      0.35     20219
+
+
+
+
+
+
